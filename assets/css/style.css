@@ -1,0 +1,207 @@
+body {
+    background:#0b0f14;
+    color:#e6f1ff;
+    font-family:Poppins,Arial;
+    text-align:center;
+}
+
+header {
+    padding:30px;
+    background:linear-gradient(135deg,#00ff9c,#00b3ff);
+    color:black;
+}
+
+.menu {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card {
+    background:#121821;
+    padding:20px;
+    border-radius:16px;
+    width:200px;
+    box-shadow:0 0 20px rgba(0,255,156,.3);
+}
+
+.btn, button {
+    background:linear-gradient(135deg,#00ff9c,#00b3ff);
+    border:none;
+    padding:10px 20px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+/* ===== Animations ===== */
+
+.hero {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 45px rgba(0,255,156,0.45);
+}
+
+button, .btn {
+    transition: transform 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.08);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.header {
+  background: linear-gradient(90deg, #00ffcc, #00bfff);
+  padding: 18px 0;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #000;
+}
+
+.logo span {
+  margin-left: 8px;
+}
+
+.menu a {
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #000;
+}
+
+.menu a:hover {
+  color: #111;
+  text-shadow: 0 0 8px #fff;
+}
+.hero {
+  height: 90vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url('../images/pizza-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  color: #00ffcc;
+}
+
+.hero-content p {
+  color: #ddd;
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 14px 35px;
+  background: linear-gradient(90deg, #00ffcc, #00bfff);
+  color: #000;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+.features {
+  padding: 80px 20px;
+  background: #0b0f14;
+  text-align: center;
+}
+
+.features h2 {
+  color: #00ffcc;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+.feature-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #00ffcc33;
+  color: #fff;
+  font-weight: 600;
+}
+.menu-section {
+  padding: 80px;
+  background: #0b0f14;
+  text-align: center;
+}
+
+.menu-section h2 {
+  color: #00ffcc;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.pizza-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.pizza-card {
+  background: #111;
+  padding: 25px;
+  border-radius: 20px;
+  width: 260px;
+  box-shadow: 0 0 20px #00ffcc44;
+}
+
+.pizza-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.pizza-card h3 {
+  color: #fff;
+  margin: 15px 0;
+}
+
+.pizza-card p {
+  color: #00ffcc;
+  font-weight: bold;
+}
